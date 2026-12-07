@@ -1,11 +1,11 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jhnlennn"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tv-set?username=jhnlennn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/tv-set?username=jhnlennn&mode=dark&v=2026-11-11" width="100%" alt="John L's GitHub on a retro TV" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/mix-tape?username=jhnlennn&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/mix-tape?username=jhnlennn&mode=dark&v=2026-11-11" width="100%" alt="John L's repositories as a mixtape" />
 </picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tv-about?username=jhnlennn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/tv-about?username=jhnlennn&mode=dark&v=2026-11-11" width="100%" alt="About John L: Hair Peace, Bed Peace" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tape-about?username=jhnlennn&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/tape-about?username=jhnlennn&mode=dark&v=2026-11-11" width="100%" alt="About John L: Hair Peace, Bed Peace" />
 </picture>
 
 <p align="center">
@@ -17,10 +17,10 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tv-log?username=jhnlennn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/tv-log?username=jhnlennn&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tape-log?username=jhnlennn&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/tape-log?username=jhnlennn&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 <a href="https://github.com/jhnlennn">GitHub</a> · <a href="https://johnlennon.com">Website</a>
 
-<sub>Retro TV · four channels of my real GitHub data · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jhnlennn">GitSkins</a></sub>
+<sub>Mixtape · tracks are my repos, plays are stars · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jhnlennn">GitSkins</a></sub>
